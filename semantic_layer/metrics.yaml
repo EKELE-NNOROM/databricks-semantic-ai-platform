@@ -1,0 +1,13 @@
+metrics:
+  - name: total_arr_usd
+    label: Total ARR (USD)
+    description: Sum of closed-won order amounts across all segments.
+    sql_expression: "SELECT SUM(amount_usd) FROM gold.orders"
+    dimensions: []
+
+  - name: revenue_by_segment
+    label: Revenue by Customer Segment
+    description: Closed-won revenue aggregated by customer segment.
+    sql_expression: "SELECT customer_segment, SUM(amount_usd) FROM gold.orders GROUP BY 1"
+    dimensions:
+      - customer_segment

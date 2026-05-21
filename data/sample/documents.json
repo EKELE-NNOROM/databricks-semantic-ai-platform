@@ -1,0 +1,20 @@
+[
+  {
+    "document_id": "doc-001",
+    "source": "policy_wiki",
+    "title": "Revenue Recognition Policy",
+    "body": "Enterprise revenue is recognized when control transfers to the customer. Subscription revenue is recognized ratably over the contract term. Professional services revenue is recognized upon milestone completion."
+  },
+  {
+    "document_id": "doc-002",
+    "source": "policy_wiki",
+    "title": "Customer Health Score",
+    "body": "Customer health combines product usage, support ticket volume, and NPS. Accounts below 40 health score are flagged for customer success outreach within 7 days."
+  },
+  {
+    "document_id": "doc-003",
+    "source": "crm",
+    "title": "Q1 Sales Summary",
+    "body": "Q1 closed-won ARR was 2.4M USD across 38 deals. Average deal size increased 12 percent year over year. Top segment was enterprise financial services."
+  }
+]

@@ -1,0 +1,7 @@
+[
+  {"order_id": "o-1001", "customer_segment": "enterprise", "amount_usd": 120000, "region": "NA", "closed_at": "2026-01-15"},
+  {"order_id": "o-1002", "customer_segment": "mid_market", "amount_usd": 45000, "region": "EMEA", "closed_at": "2026-01-22"},
+  {"order_id": "o-1003", "customer_segment": "enterprise", "amount_usd": 98000, "region": "NA", "closed_at": "2026-02-03"},
+  {"order_id": "o-1004", "customer_segment": "smb", "amount_usd": 12000, "region": "APAC", "closed_at": "2026-02-18"},
+  {"order_id": "o-1005", "customer_segment": "enterprise", "amount_usd": 220000, "region": "NA", "closed_at": "2026-03-01"}
+]
