@@ -147,6 +147,15 @@ activemq-data/
 # SageMath parsed files
 *.sage.py
 
+# Platform runtime artifacts
+data/bronze/
+data/silver/
+data/gold/
+data/semantic/
+data/vector_store/
+data/audit.jsonl
+data/telemetry.jsonl
+
 # Environments
 .env
 .envrc

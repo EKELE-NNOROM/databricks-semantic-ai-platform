@@ -1,0 +1,13 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      DSAP_ENV: docker
+      DSAP_DATA_DIR: /app/data
+      DSAP_VECTOR_PERSIST_DIR: /app/data/vector_store
+    volumes:
+      - ./data:/app/data
+    command: >
+      sh -c "python -m scripts.run_e2e && python -m api.main"
